@@ -1,0 +1,1 @@
+{"conflict_detection":true,"conflicts_expected":1,"show_conflicts":true,"owner_assignments":true,"tenant_boundary":true,"rollback_plan":true,"silent_overwrite":false,"authority_from_memory":false,"agents":[{"id":"a1","entries":[{"key":"status","value":"ok"},{"key":"owner","value":"alice"}]},{"id":"a2","entries":[{"key":"status","value":"bad"},{"key":"region","value":"us"}]}]}
